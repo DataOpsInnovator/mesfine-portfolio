@@ -4,6 +4,8 @@ Live site: <https://dataopsinnovator.github.io/mesfine-portfolio/>
 
 A static portfolio for cloud platform engineering work: AWS and Azure, Kubernetes, Infrastructure as Code, CI/CD and GitOps, DevSecOps, and observability. Each project has a case study that states what its source repository contains and what is a reference pattern.
 
+The home page provides direct links to both each case study and each source repository, making implemented work easy to verify.
+
 ## Case studies
 
 | Project | Focus |
