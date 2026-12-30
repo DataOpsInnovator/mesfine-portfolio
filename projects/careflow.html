@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="CareFlow — Enterprise Multi-Region Healthcare Cloud Platform project by Mesfin Getachew.">
+<meta name="description" content="CareFlow — Enterprise Multi-Region Healthcare Cloud Platform project by Mesfin Getachew. Apache-2.0 portfolio reference with synthetic healthcare data and explicit deployment boundaries.">
 <meta property="og:title" content="CareFlow | Mesfin Getachew">
 <meta property="og:description" content="Healthcare cloud platform project focused on multi-region architecture.">
 <meta property="og:image" content="../assets/images/careflow-logo.png">
@@ -18,7 +18,7 @@
 <section class="section careflow-hero"><div class="shell">
 <p class="eyebrow">FEATURED PROJECT · HEALTHCARE CLOUD</p>
 <h1 style="font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;letter-spacing:-.05em">CareFlow — Enterprise Multi-Region Healthcare Cloud Platform</h1>
-<p class="lede">A featured project exploring cloud platform architecture for connected healthcare services across regions.</p>
+<p class="lede">A public, synthetic healthcare platform reference covering multi-region AWS architecture, Kubernetes, GitOps, DevSecOps, observability and disaster-recovery readiness.</p>
 <div class="careflow-actions"><a class="btn primary" href="https://github.com/DataOpsInnovator/CareFlow-Enterprise-Multi-Region-Healthcare-Cloud-Platform" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a><a class="btn" href="../index.html#work">Back to all projects</a></div>
 <div class="careflow-logo-panel" style="margin-top:34px"><img src="../assets/images/careflow-logo.png" alt="CareFlow logo: Better Health. Connected Globally."></div>
 </div></section>
@@ -34,6 +34,7 @@
 <li><strong>Workload isolation:</strong> private EKS workloads, Kubernetes policy controls and network policies define workload boundaries.</li>
 <li><strong>Resilience:</strong> primary region plus warm standby, with recovery mechanisms selected around authoritative data and RPO requirements.</li>
 <li><strong>Operations:</strong> telemetry, SLO-oriented alerting, restore procedures and explicit failover/failback readiness gates.</li>
+<li><strong>Governance:</strong> Apache-2.0 licensing, canonical CODEOWNERS and repository-hygiene guidance support public release review.</li>
 </ul></article>
 <article class="careflow-panel"><p class="eyebrow">TRUST BOUNDARIES</p><h2>Security and failure domains</h2><ul>
 <li>Internet and edge controls are untrusted ingress boundaries.</li><li>Application workloads run in private Kubernetes namespaces.</li><li>Data services are isolated and use encryption key controls.</li><li>Administrative actions require short-lived identities and explicit approvals.</li><li>Failure analysis considers availability zones, clusters, applications, databases, eventing, regions and CI/CD.</li>
@@ -48,10 +49,10 @@ cd CareFlow-Enterprise-Multi-Region-Healthcare-Cloud-Platform
 git status --short
 make help  # if provided by the current checkout</pre><h2 style="margin-top:26px">2. Run tests and validation</h2><pre style="white-space:pre-wrap;overflow:auto;color:#cbd5e1">make unit
 make test
-make validate</pre><p>According to the repository's validation notes, the packaging checks recorded seven passing repository contract/security/DR/unit tests. Terraform initialization/validation, Helm lint, live AWS deployment, IAM/OIDC verification, EKS bootstrap, Argo CD sync, load testing, restore, and regional failover were not executable in that packaging environment and remain separate deployment gates.</p><p><strong>Expected evidence to capture:</strong> commit SHA, tool versions, command and exit code, CI run URL, test summary, Terraform plan (redacted), scanner output, and any skipped checks with reasons.</p></div>
+make validate</pre><p>The repository publishes a public-release checklist and records Apache-2.0 licensing, synthetic-only data boundaries and canonical CODEOWNERS ownership. Packaging validation records seven passing contract/security/DR/unit tests. Terraform initialization/validation, Helm lint, live AWS deployment, IAM/OIDC verification, EKS bootstrap, Argo CD sync, load testing, restore, and regional failover are separate deployment gates.</p><p><strong>Expected evidence to capture:</strong> commit SHA, tool versions, command and exit code, CI run URL, test summary, Terraform plan (redacted), scanner output, and any skipped checks with reasons.</p></div>
 <div class="careflow-layout" style="margin-top:24px">
 <article class="careflow-panel"><h2>Validation sources</h2><ul><li><a href="https://github.com/DataOpsInnovator/CareFlow-Enterprise-Multi-Region-Healthcare-Cloud-Platform/blob/main/VALIDATION.md" target="_blank" rel="noopener noreferrer">Validation status and limitations</a></li><li><a href="https://github.com/DataOpsInnovator/CareFlow-Enterprise-Multi-Region-Healthcare-Cloud-Platform/blob/main/Makefile" target="_blank" rel="noopener noreferrer">Makefile targets</a></li><li><a href="https://github.com/DataOpsInnovator/CareFlow-Enterprise-Multi-Region-Healthcare-Cloud-Platform/tree/main/.github/workflows" target="_blank" rel="noopener noreferrer">CI and security workflows</a></li><li><a href="https://github.com/DataOpsInnovator/CareFlow-Enterprise-Multi-Region-Healthcare-Cloud-Platform/tree/main/tests" target="_blank" rel="noopener noreferrer">Test suites</a></li></ul></article>
-<article class="careflow-panel"><h2>Evidence boundary</h2><p>This is a portfolio project using synthetic data. It is not a claim of HIPAA or HITRUST certification, nor proof that a live multi-region environment has been deployed or exercised. Do not publish credentials, patient data, unredacted plans, account IDs, or security-sensitive logs.</p></article>
+<article class="careflow-panel"><h2>Evidence boundary</h2><p>This is an Apache-2.0 licensed portfolio project using synthetic data. It is not a claim of HIPAA or HITRUST certification, nor proof that a live multi-region environment has been deployed or exercised. The release checklist also requires branch protection, secret scanning, final CI/DR review and AWS identity validation before publication claims.</p></article>
 </div>
 </div></section>
 <section class="section dark"><div class="shell careflow-layout">
