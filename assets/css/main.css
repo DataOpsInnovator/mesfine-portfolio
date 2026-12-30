@@ -61,6 +61,9 @@
 .work:has(a.stretched:focus-visible){outline:3px solid #70e3f2;outline-offset:4px}
 .work-body .more{color:#70e3f2;font-size:.84rem;font-weight:850}
 .work:hover .more{text-decoration:underline}
+.work-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.source-link{position:relative;z-index:3;display:inline-flex;align-items:center;color:#edf2f7;font-size:.76rem;font-weight:850;border:1px solid #293849;border-radius:999px;padding:5px 9px}
+.source-link:hover{color:#70e3f2;border-color:#70e3f2}
 /* Shared case-study panel (previously defined only inside careflow.html) */
 .careflow-panel{border:1px solid #202b3a;border-radius:16px;background:#0c1119;padding:26px}
 
