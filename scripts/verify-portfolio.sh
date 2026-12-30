@@ -5,7 +5,7 @@ required=(
   "index.html" "README.md"
   "assets/css/main.css" "assets/js/main.js"
   ".github/workflows/deploy.yml" ".github/workflows/quality.yml"
-  "assets/images/profile.png" "assets/images/favicon.svg" "assets/images/social-card.png"
+  "assets/images/profile.webp" "assets/images/favicon.svg" "assets/images/social-card.png"
   "assets/images/careflow-brand.svg" "assets/images/ai-infra-agent-brand.svg"
   "assets/images/ai-incident-copilot-brand.svg" "assets/images/java-gitops-brand.svg"
   "assets/images/cloud-migration-dr-brand.svg" "assets/images/terraform-jenkins-brand.svg"

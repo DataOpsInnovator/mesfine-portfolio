@@ -14,8 +14,8 @@ The home page provides direct links to both each case study and each source repo
 | Servicing Ledger Platform | v2 synthetic loan-servicing workflow with idempotent writes, PostgreSQL, compensating reversals and a transactional outbox; CI evidence exists, while live AWS staging remains pending |
 | AI-Infra-Agent | AI-assisted Terraform and infrastructure review |
 | AI-Incident-Copilot | Local retrieval-augmented incident assistant (Python, Oracle Database 26ai, LangChain, Ollama) |
-| Java GitOps CI/CD Platform | Jenkins, Maven, SonarQube, Helm, Argo CD and Kubernetes |
-| Cloud Migration & DR | AWS and Azure migration and disaster recovery with Terraform and Ansible |
+| Java GitOps CI/CD Platform | Jenkins, Maven, SonarQube, Docker and a GitOps manifest update |
+| Cloud Migration & DR | Early scaffold for AWS and Azure migration and recovery |
 | Terraform on AWS | Terraform infrastructure code; the CI delivery diagram is a reference pattern, because the source repository has no Jenkinsfile |
 | Jenkins Terraform Pipeline | Parameterized Jenkins pipeline for the Terraform lifecycle on AWS; no Docker or Kubernetes delivery pipeline |
 
@@ -54,7 +54,7 @@ bash scripts/verify-portfolio.sh                       # required files and loca
 npx html-validate@9.7.1 index.html "projects/*.html"   # HTML validity (config: .htmlvalidate.json)
 ```
 
-On every pull request and push, GitHub Actions runs:
+GitHub Actions runs these on pull requests, and pushes must pass both before deployment:
 
 - **Validate and deploy** (`deploy.yml`): the verifier, then deployment to GitHub Pages on pushes to the default branch.
 - **Quality checks** (`quality.yml`): HTML validation, local and external link checks, and Lighthouse CI with minimum scores for accessibility (0.95) and SEO (0.9), and warnings for best practices and performance (`.lighthouserc.json`).
